@@ -1,0 +1,21 @@
+# Executable files
+*.exe
+*.com
+*.obj
+
+# EMU8086 generated files
+*.debug
+*.list
+*.symbol
+*.~asm
+
+# Temporary files
+*.tmp
+*.bak
+
+# Windows system files
+Thumbs.db
+Desktop.ini
+
+# VS Code
+.vscode/
